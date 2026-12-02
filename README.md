@@ -87,7 +87,7 @@ VITE_GEMINI_API_KEY=your_gemini_api_key_here
 ```bash
 npm run dev
 ```
-Open **[http://localhost:5173/](http://localhost:5173/)**.
+
 
 ### 4. Lint, Test, Coverage & Production Build
 ```bash
